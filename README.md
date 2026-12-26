@@ -1,3 +1,6 @@
+<img width="1106" height="750" alt="single-player" src="https://github.com/user-attachments/assets/fac07df1-7eaf-4f3f-b6fe-7cafc1e14191" />
+<img width="940" height="562" alt="main-menu" src="https://github.com/user-attachments/assets/f4b36266-da03-4766-ad81-c107b1455ac5" />
+<img width="1280" height="804" alt="head-to-head" src="https://github.com/user-attachments/assets/51ad6bf2-1719-4f55-a1c7-fcb1d252cf11" />
 # Stackline-DOS-3.0
 
 **A classic falling-block puzzle game for DOS, featuring single-player gameplay and competitive two-player matches.**
