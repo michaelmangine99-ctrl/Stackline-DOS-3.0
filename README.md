@@ -39,13 +39,10 @@ Stackline DOS 3.0 introduces local competitive multiplayer while preserving the 
 - Multiplayer rematch functionality
 - Original retro ASCII graphics preserved
 
-Stackline-DOS-3.0/
-├── README.md
-├── STACKLIN.EXE
-└── screenshots/
-    ├── main-menu.png
-    ├── single-player.png
-    └── head-to-head.png
+## Screenshots<img width="1106" height="750" alt="single-player" src="https://github.com/user-attachments/assets/f71336c9-b362-47ff-92f3-e1d62310512c" />
+<img width="940" height="562" alt="main-menu" src="https://github.com/user-attachments/assets/0dd63d22-1f11-4477-a06c-f45cf48b4d57" />
+<img width="1280" height="804" alt="head-to-head" src="https://github.com/user-attachments/assets/3f5dc9c1-2088-4d58-8498-176461d65486" />
+
 
 ## Game Modes
 
